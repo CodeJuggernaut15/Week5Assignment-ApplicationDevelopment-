@@ -1,11 +1,15 @@
+using System.Security.Cryptography.X509Certificates;
 using Week5WORKSHOP;
 
-public class NepaliTeacher
+public class NepaliTeacher:Teacher 
 {
-    public static void Main()
+     static void Main()
     {
-    Teacher teacher = new Teacher();
-    teacher.Teaching();
+   
+    public void Teaching()
+    {
+        Console.WriteLine("Overridden text from teaching method");
+    }
    
     }
 }
