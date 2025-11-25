@@ -1,0 +1,15 @@
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\bin\Debug\net9.0\Week5Workshop.exe
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\bin\Debug\net9.0\Week5Workshop.deps.json
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\bin\Debug\net9.0\Week5Workshop.runtimeconfig.json
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\bin\Debug\net9.0\Week5Workshop.dll
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\bin\Debug\net9.0\Week5Workshop.pdb
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.AssemblyInfo.cs
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.sourcelink.json
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.dll
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\refint\Week5Workshop.dll
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.pdb
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\Week5Workshop.genruntimeconfig.cache
+C:\Users\Acer\Desktop\Academics\ApplicationDevelopment\Week5Workshop\obj\Debug\net9.0\ref\Week5Workshop.dll
